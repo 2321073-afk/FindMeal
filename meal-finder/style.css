@@ -1,0 +1,92 @@
+
+body {
+    background: linear-gradient(135deg, #7f1d1d, #c2410c, #ea580c, #b45309);
+    background-attachment: fixed;
+    color: #fff;
+    text-shadow: 0 1px 3px rgba(0, 0, 0, 0.35);
+}
+
+
+.glass {
+    background: rgba(255, 255, 255, 0.15);
+    backdrop-filter: blur(14px);
+    -webkit-backdrop-filter: blur(14px);
+    border: 1px solid rgba(255, 255, 255, 0.35);
+    border-radius: 20px;
+    box-shadow: 0 8px 32px rgba(67, 20, 7, 0.35);
+}
+
+.glass-input,
+.glass-input:focus {
+    background: rgba(255, 255, 255, 0.2);
+    border: 1px solid rgba(255, 255, 255, 0.5);
+    color: #fff;
+}
+
+.glass-input:focus {
+    box-shadow: 0 0 0 4px rgba(255, 255, 255, 0.25);
+}
+
+.glass-input::placeholder {
+    color: rgba(255, 255, 255, 0.7);
+}
+
+.glass-btn,
+.glass-btn-alt {
+    color: #fff;
+    font-weight: 600;
+    border: 1px solid rgba(255, 255, 255, 0.5);
+    backdrop-filter: blur(10px);
+}
+
+.glass-btn { background: rgba(185, 28, 28, 0.85); }
+.glass-btn-alt { background: rgba(77, 124, 15, 0.85); }
+
+.glass-btn:hover,
+.glass-btn-alt:hover {
+    background: rgba(255, 255, 255, 0.35);
+    color: #fff;
+}
+
+.glass-btn-alt:disabled {
+    color: #fff;
+    border-color: rgba(255, 255, 255, 0.3);
+}
+
+.meal-card {
+    overflow: hidden;
+    transition: transform 0.2s;
+}
+
+.meal-card:hover {
+    transform: translateY(-6px);
+}
+
+.meal-card img {
+    width: 100%;
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+}
+
+.instructions {
+    max-height: 180px;
+    overflow-y: auto;
+    white-space: pre-line;
+    background: rgba(0, 0, 0, 0.18);
+    border-radius: 12px;
+    padding: 12px;
+}
+
+footer a {
+    color: #fff;
+}
+
+
+header.container,
+footer.container {
+    width: calc(100% - 24px);
+}
+
+.badge {
+    text-shadow: none;
+}
